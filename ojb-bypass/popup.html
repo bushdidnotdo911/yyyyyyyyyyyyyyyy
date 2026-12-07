@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>OJB Bypass</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="logo">OJB<span>//</span>BYPASS</div>
+    <div class="status"><span id="dot" class="dot"></span><span id="statusText">checking…</span></div>
+  </header>
+
+  <button id="bypassBtn">⚡ RUN BYPASS</button>
+  <button id="revealAllBtn" class="ghost">REVEAL ALL HIDDEN ELEMENTS</button>
+
+  <div class="toggles">
+    <label class="toggle"><input type="checkbox" id="optReveal"><span class="track"></span><span class="lbl">Auto-reveal hidden content</span></label>
+    <label class="toggle"><input type="checkbox" id="optClick"><span class="track"></span><span class="lbl">Auto-click verify buttons</span></label>
+    <label class="toggle"><input type="checkbox" id="optForce"><span class="track"></span><span class="lbl">Keep verification forced</span></label>
+  </div>
+
+  <div class="section">
+    <div class="sec-title">CAPTURED LINKS <span id="linkCount"></span></div>
+    <div id="links" class="links"><div class="empty">Nothing captured yet — browse the page.</div></div>
+  </div>
+
+  <div class="section">
+    <div class="sec-title">LOG</div>
+    <div id="log" class="log"></div>
+  </div>
+
+  <footer>ojailbreaks.com gate unlocker · runs client-side</footer>
+  <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "OJB Bypass — ojailbreaks.com unlocker",
+  "version": "1.0.0",
+  "description": "Skips the Discord / verification gates on ojailbreaks.com and reveals hidden scripts & downloads.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage", "scripting"],
+  "host_permissions": [
+    "*://ojailbreaks.com/*",
+    "*://*.ojailbreaks.com/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "OJB Bypass"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://ojailbreaks.com/*", "*://*.ojailbreaks.com/*"],
+      "js": ["sniffer.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": true
+    },
+    {
+      "matches": ["*://ojailbreaks.com/*", "*://*.ojailbreaks.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": true
+    }
+  ]
+}
